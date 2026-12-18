@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-18",
+  "run": "https://github.com/boss489/street-kings/actions/runs/50284020317",
+  "environment": "GitHub Actions Ubuntu headless Chromium, software WebGL",
+  "passed": true,
+  "checks": [
+    "production WebGL boot",
+    "real keyboard timed three-point basket",
+    "real keyboard movement",
+    "native multi-touch joystick plus dash and release",
+    "pause and resume",
+    "animation lab slow playback",
+    "recruitment equipment and IndexedDB reload",
+    "five mobile landscape and tablet layouts",
+    "offline PWA reload and saved progress"
+  ],
+  "errors": [],
+  "fpsSample": 60,
+  "mobileHardwareTested": false
+}
