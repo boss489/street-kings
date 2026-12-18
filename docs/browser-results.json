@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-18",
+  "charge": 0.7249999999999999,
+  "checks": [
+    "WebGL renderer",
+    "keyboard movement",
+    "release begins shot animation",
+    "hand release launches physical ball",
+    "timed three point shot scores",
+    "pass catches and switches controlled teammate",
+    "signature consumes gauge and activates buff",
+    "pause freezes simulation",
+    "result rewards settle once",
+    "recruit player",
+    "duplicate recruitment prevented",
+    "team assignment",
+    "equipment purchase equips appearance",
+    "IndexedDB contains team and equipment",
+    "Animation Lab renders articulated pose and ball",
+    "live tuning changes current simulation"
+  ],
+  "method": "DOM keyboard and UI handlers; deterministic 120Hz simulation stepping in Orca background tab",
+  "passed": true,
+  "performanceMeasured": false,
+  "renderer": "WebGL"
+}

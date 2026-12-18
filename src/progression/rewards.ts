@@ -1,0 +1,4 @@
+import type { Match } from '../core/match.ts';
+export function mission(m: Match) { const team = m.players.filter(p => p.team === 0); const stage = m.options.stage ?? 0; if (m.options.mode !== 'story' || stage % 5 !== 3)
+    return { title: '', complete: true, progress: 0, target: 0 }; const sum = (key: 'assists' | 'steals' | 'blocks' | 'rebounds') => team.reduce((v, p) => v + p[key], 0); const n = Math.floor(stage / 5) % 5; const title = ['팀 어시스트 2회', '스틸 1회', '블로킹 1회', '리바운드 3회', '8점 이상 득점'][n], progress = [sum('assists'), sum('steals'), sum('blocks'), sum('rebounds'), m.score[0]][n], target = [2, 1, 1, 3, 8][n]; return { title, progress, target, complete: progress >= target }; }
+export const BOSS_RECRUITS = ['rex', 'tank', 'ghost', 'titan', 'blaze', 'sky', 'rex', 'titan', 'ghost', 'sky'];

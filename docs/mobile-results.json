@@ -1,0 +1,317 @@
+[
+  {
+    "controls": [
+      {
+        "height": 66.5,
+        "name": "scoreboard",
+        "visible": true,
+        "width": 236,
+        "x": 282,
+        "y": 7.1953125
+      },
+      {
+        "height": 104,
+        "name": "이동 조이스틱",
+        "visible": true,
+        "width": 104,
+        "x": 40,
+        "y": 227.203125
+      },
+      {
+        "height": 43,
+        "name": "필살기",
+        "visible": true,
+        "width": 43,
+        "x": 702,
+        "y": 186
+      },
+      {
+        "height": 46,
+        "name": "대시",
+        "visible": true,
+        "width": 46,
+        "x": 589,
+        "y": 271
+      },
+      {
+        "height": 53,
+        "name": "개인기 또는 스틸",
+        "visible": true,
+        "width": 53,
+        "x": 641,
+        "y": 227
+      },
+      {
+        "height": 51,
+        "name": "패스 또는 선수 전환",
+        "visible": true,
+        "width": 51,
+        "x": 646,
+        "y": 291
+      },
+      {
+        "height": 68,
+        "name": "슛 또는 블록",
+        "visible": true,
+        "width": 68,
+        "x": 700,
+        "y": 242
+      }
+    ],
+    "height": 360,
+    "overflow": false,
+    "width": 800
+  },
+  {
+    "controls": [
+      {
+        "height": 66.5,
+        "name": "scoreboard",
+        "visible": true,
+        "width": 236,
+        "x": 304,
+        "y": 7.796875
+      },
+      {
+        "height": 104,
+        "name": "이동 조이스틱",
+        "visible": true,
+        "width": 104,
+        "x": 42.1953125,
+        "y": 254.8046875
+      },
+      {
+        "height": 43,
+        "name": "필살기",
+        "visible": true,
+        "width": 43,
+        "x": 744.2421875,
+        "y": 214.5
+      },
+      {
+        "height": 46,
+        "name": "대시",
+        "visible": true,
+        "width": 46,
+        "x": 631.2421875,
+        "y": 299.5
+      },
+      {
+        "height": 53,
+        "name": "개인기 또는 스틸",
+        "visible": true,
+        "width": 53,
+        "x": 683.2421875,
+        "y": 255.5
+      },
+      {
+        "height": 51,
+        "name": "패스 또는 선수 전환",
+        "visible": true,
+        "width": 51,
+        "x": 688.2421875,
+        "y": 319.5
+      },
+      {
+        "height": 68,
+        "name": "슛 또는 블록",
+        "visible": true,
+        "width": 68,
+        "x": 742.2421875,
+        "y": 270.5
+      }
+    ],
+    "height": 390,
+    "overflow": false,
+    "width": 844
+  },
+  {
+    "controls": [
+      {
+        "height": 66.5,
+        "name": "scoreboard",
+        "visible": true,
+        "width": 236,
+        "x": 339.5,
+        "y": 8.234375
+      },
+      {
+        "height": 104,
+        "name": "이동 조이스틱",
+        "visible": true,
+        "width": 104,
+        "x": 45.75,
+        "y": 275.046875
+      },
+      {
+        "height": 43,
+        "name": "필살기",
+        "visible": true,
+        "width": 43,
+        "x": 812.40625,
+        "y": 235.40625
+      },
+      {
+        "height": 46,
+        "name": "대시",
+        "visible": true,
+        "width": 46,
+        "x": 699.40625,
+        "y": 320.40625
+      },
+      {
+        "height": 53,
+        "name": "개인기 또는 스틸",
+        "visible": true,
+        "width": 53,
+        "x": 751.40625,
+        "y": 276.40625
+      },
+      {
+        "height": 51,
+        "name": "패스 또는 선수 전환",
+        "visible": true,
+        "width": 51,
+        "x": 756.40625,
+        "y": 340.40625
+      },
+      {
+        "height": 68,
+        "name": "슛 또는 블록",
+        "visible": true,
+        "width": 68,
+        "x": 810.40625,
+        "y": 291.40625
+      }
+    ],
+    "height": 412,
+    "overflow": false,
+    "width": 915
+  },
+  {
+    "controls": [
+      {
+        "height": 66.5,
+        "name": "scoreboard",
+        "visible": true,
+        "width": 236,
+        "x": 348,
+        "y": 8.59375
+      },
+      {
+        "height": 104,
+        "name": "이동 조이스틱",
+        "visible": true,
+        "width": 104,
+        "x": 46.59375,
+        "y": 291.6015625
+      },
+      {
+        "height": 43,
+        "name": "필살기",
+        "visible": true,
+        "width": 43,
+        "x": 828.7265625,
+        "y": 252.5
+      },
+      {
+        "height": 46,
+        "name": "대시",
+        "visible": true,
+        "width": 46,
+        "x": 715.7265625,
+        "y": 337.5
+      },
+      {
+        "height": 53,
+        "name": "개인기 또는 스틸",
+        "visible": true,
+        "width": 53,
+        "x": 767.7265625,
+        "y": 293.5
+      },
+      {
+        "height": 51,
+        "name": "패스 또는 선수 전환",
+        "visible": true,
+        "width": 51,
+        "x": 772.7265625,
+        "y": 357.5
+      },
+      {
+        "height": 68,
+        "name": "슛 또는 블록",
+        "visible": true,
+        "width": 68,
+        "x": 826.7265625,
+        "y": 308.5
+      }
+    ],
+    "height": 430,
+    "overflow": false,
+    "width": 932
+  },
+  {
+    "controls": [
+      {
+        "height": 86,
+        "name": "scoreboard",
+        "visible": true,
+        "width": 337,
+        "x": 343.5,
+        "y": 19.1953125
+      },
+      {
+        "height": 142,
+        "name": "이동 조이스틱",
+        "visible": true,
+        "width": 142,
+        "x": 51.1953125,
+        "y": 572.2421875
+      },
+      {
+        "height": 56,
+        "name": "필살기",
+        "visible": true,
+        "width": 56,
+        "x": 896.046875,
+        "y": 531.28125
+      },
+      {
+        "height": 60,
+        "name": "대시",
+        "visible": true,
+        "width": 60,
+        "x": 746.046875,
+        "y": 644.28125
+      },
+      {
+        "height": 70,
+        "name": "개인기 또는 스틸",
+        "visible": true,
+        "width": 70,
+        "x": 814.046875,
+        "y": 584.28125
+      },
+      {
+        "height": 68,
+        "name": "패스 또는 선수 전환",
+        "visible": true,
+        "width": 68,
+        "x": 820.046875,
+        "y": 669.28125
+      },
+      {
+        "height": 91,
+        "name": "슛 또는 블록",
+        "visible": true,
+        "width": 91,
+        "x": 892.046875,
+        "y": 604.28125
+      }
+    ],
+    "height": 768,
+    "overflow": false,
+    "width": 1024
+  }
+]
